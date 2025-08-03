@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "449714043047",
+    "project_id": "auth-example-zehra",
+    "storage_bucket": "auth-example-zehra.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:449714043047:android:616dfb1093b4110a58c382",
+        "android_client_info": {
+          "package_name": "com.example.firebase_authentication_example"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD659czG4ICDrvBDWHHFJvnL6dGm7XAJQk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
